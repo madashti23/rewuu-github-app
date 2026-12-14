@@ -1,0 +1,18 @@
+# Cloudflare Worker configuration for the Rewuu Feedback Forms GitHub App.
+# Deploy on the Workers Free plan: no bindings, no paid features, zero dependencies.
+
+name = "rewuu-github-app"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+REWUU_API_BASE_URL = "https://rewuu.com/api/rest/v1"
+GITHUB_API_BASE_URL = "https://api.github.com"
+REWUU_FEEDBACK_FORM_ID = ""
+
+# Secrets — set with `npx wrangler secret put <NAME>` and never commit them:
+#   GITHUB_WEBHOOK_SECRET   the webhook secret from the GitHub App settings
+#   GITHUB_APP_ID           the numeric GitHub App id
+#   GITHUB_APP_PRIVATE_KEY  the App private key PEM (PKCS#1 or PKCS#8)
+#   REWUU_API_KEY           a Rewuu full-access API key (rwu_...)

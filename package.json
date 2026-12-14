@@ -1,0 +1,18 @@
+{
+  "name": "rewuu-github-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rewuu Feedback Forms GitHub App: a zero-dependency Cloudflare Worker that turns labeled GitHub issues and published releases into Rewuu feedback forms and share links.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "scan:wording": "node scripts/wording-scan.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "dependencies": {}
+}
